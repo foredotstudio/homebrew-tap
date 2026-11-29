@@ -1,6 +1,6 @@
 cask "soundbar" do
-  version "1.2.2"
-  sha256 "d79ce614731c66fd3f74804588f2ec358b8c5c6c975125cf83e07ea31954dfd9"
+  version "1.2.3"
+  sha256 "99ff6963366a587a741c6701834c2ed3764273a4490000177cfd6565fdae996b"
 
   url "https://statics.fore.studio/soundbar/downloads/SoundBar-#{version}.dmg"
   name "SoundBar"
