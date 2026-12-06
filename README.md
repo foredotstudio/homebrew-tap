@@ -49,3 +49,17 @@ SoundBar updates itself too. To remove it and its data:
 ```sh
 brew uninstall --zap --cask soundbar
 ```
+
+## Flit
+
+```sh
+brew install --cask foredotstudio/tap/flit
+```
+
+[Flit](https://flit.fyi) is a dictation app for Mac that runs on your Mac: hold a key in any app, talk, and the text is typed where you are, with fillers gone and punctuation in. It also records meetings in Zoom, Google Meet, Microsoft Teams, FaceTime and Slack with no bot in the call, keeps voice notes, transcribes files and YouTube links with each speaker named, and answers questions from all of it. It needs a Mac with Apple silicon and macOS 14 or later. Every feature is free for seven days; after that it needs a license key.
+
+Flit updates itself too. Its meetings, notes, history and downloaded models are in `~/Library/Application Support/Flit`, and only `--zap` removes them:
+
+```sh
+brew uninstall --zap --cask flit
+```
