@@ -1,6 +1,6 @@
 cask "vitals" do
-  version "1.15.1"
-  sha256 "adf4c60709572e699da4fa2645fad3a80dfd53e7d92b4ee320c403015ac47be9"
+  version "1.15.2"
+  sha256 "22f914d2752b93da3634a7b1ff8227f9333cb78d821808020976e583c057769c"
 
   url "https://statics.fore.studio/vitals/downloads/Vitals-#{version}.dmg"
   name "Vitals"
