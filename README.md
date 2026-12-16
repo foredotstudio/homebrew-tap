@@ -63,3 +63,17 @@ Flit updates itself too. Its meetings, notes, history and downloaded models are 
 ```sh
 brew uninstall --zap --cask flit
 ```
+
+## Tabcast
+
+```sh
+brew install --cask foredotstudio/tap/tabcast
+```
+
+[Tabcast](https://tabcastmac.com) searches every open tab and window on your Mac: ⌥Space finds a tab in Chrome, Safari, Arc, Firefox, Edge, Brave and the rest, in every profile, or any app's window by its title, and ⌥Tab is a window switcher with a picture of every window. It needs macOS 14 or later. Every feature is free for three days; after that it needs a license key.
+
+Tabcast updates itself too. To remove it and its data:
+
+```sh
+brew uninstall --zap --cask tabcast
+```
