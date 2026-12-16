@@ -77,3 +77,17 @@ Tabcast updates itself too. To remove it and its data:
 ```sh
 brew uninstall --zap --cask tabcast
 ```
+
+## Rowpunk
+
+```sh
+brew install --cask foredotstudio/tap/rowpunk
+```
+
+[Rowpunk](https://rowpunk.com) opens CSV, TSV, JSON, Parquet and Excel files of any size on a Mac: millions of rows in about a second, to filter, sort, chart and edit, with SQL across every open file and an MCP server for AI agents. It needs a Mac with Apple silicon and macOS 14 or later. Every feature is free for three days; after that it needs a license key.
+
+Rowpunk updates itself too. To remove it and its data:
+
+```sh
+brew uninstall --zap --cask rowpunk
+```
