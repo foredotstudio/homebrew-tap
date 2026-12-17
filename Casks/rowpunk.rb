@@ -1,6 +1,6 @@
 cask "rowpunk" do
-  version "1.0.1"
-  sha256 "283998d9a25f778d8c2a4e6daf14c39398b158bf8d0a4097463a8d5c9c36f9d1"
+  version "1.0.2"
+  sha256 "9419dc0715feb2a470890cc23df6f590f9f81fbe4c4cabb5db233fa95bbcd04c"
 
   url "https://statics.fore.studio/rowpunk/downloads/Rowpunk-#{version}.dmg"
   name "Rowpunk"
