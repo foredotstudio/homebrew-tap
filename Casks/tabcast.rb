@@ -1,6 +1,6 @@
 cask "tabcast" do
-  version "1.1"
-  sha256 "1ace92a1f6e340670a9e454aad1c15972c7306e09f95f09c70e3488179a6a8ff"
+  version "1.1.1"
+  sha256 "06712115d20dfb98e44c70c2803bb4639be680b9b3e1df794df1bb2fef24dff6"
 
   url "https://statics.fore.studio/tabcast/downloads/Tabcast-#{version}.dmg"
   name "Tabcast"
