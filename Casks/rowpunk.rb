@@ -1,6 +1,6 @@
 cask "rowpunk" do
-  version "1.1.2"
-  sha256 "e117f10770309f91fc2cd9db0ff814aa2d2d8f00f21c3b9bc5ffcd7c32e17db8"
+  version "1.2"
+  sha256 "626173ed3e0cda35bdd0b0dc854c45ced9b9d87726aacb1cb070cb8ac0800852"
 
   url "https://statics.fore.studio/rowpunk/downloads/Rowpunk-#{version}.dmg"
   name "Rowpunk"
@@ -17,6 +17,7 @@ cask "rowpunk" do
   depends_on macos: :sonoma
 
   app "Rowpunk.app"
+  binary "#{appdir}/Rowpunk.app/Contents/Helpers/rowpunk"
 
   # quit asks through System Events, which a Terminal without Automation access can't; the
   # signal ends it anyway.
