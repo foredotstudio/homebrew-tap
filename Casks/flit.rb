@@ -1,6 +1,6 @@
 cask "flit" do
-  version "2.2.2"
-  sha256 "8fac551b212c162b5807ec3cb0168a23f5509510bd2c190379e09d0e4914366f"
+  version "2.2.3"
+  sha256 "a2a3cbc03d54a22d68917b2fac671c4991a6c9d38d97ff02ed49ef3e4a85ca09"
 
   url "https://statics.fore.studio/flit/downloads/Flit-#{version}.dmg"
   name "Flit"
