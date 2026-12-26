@@ -1,6 +1,6 @@
 cask "levers" do
-  version "1.12.1"
-  sha256 "b2472dc512c2cdc5a26b7bbb3a450334d5cc1f4b12228c6eeccf05c293b366c1"
+  version "1.12.2"
+  sha256 "067448bc5830fd8a211c12a4597bd948ef53790abd8ff4a71b33feabf08e3ed7"
 
   url "https://statics.fore.studio/levers/downloads/Levers-#{version}.dmg"
   name "Levers"
