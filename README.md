@@ -91,3 +91,17 @@ Rowpunk updates itself too. To remove it and its data:
 ```sh
 brew uninstall --zap --cask rowpunk
 ```
+
+## Datapunk
+
+```sh
+brew install --cask foredotstudio/tap/datapunk
+```
+
+[Datapunk](https://datapunk.app) is a Postgres, MySQL and SQLite client for you and your AI agents: browse and edit tables, write SQL, and see every change an agent wants to make before it is saved. It needs a Mac with Apple silicon and macOS 14 or later. Every feature is free for seven days; after that it needs a license key.
+
+Datapunk updates itself too. To remove it and its data:
+
+```sh
+brew uninstall --zap --cask datapunk
+```
