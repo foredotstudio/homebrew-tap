@@ -1,6 +1,6 @@
 cask "datapunk" do
-  version "1.0"
-  sha256 "c22ccaf1867af17d03fd198d96654960a01e002a84cddc7982d402266fcb1acc"
+  version "1.1"
+  sha256 "d36ade3ba76570d4528296bb5ec74adbb856c32622a2c010ccfb537d317b901b"
 
   url "https://statics.fore.studio/datapunk/downloads/Datapunk-#{version}.dmg"
   name "Datapunk"
